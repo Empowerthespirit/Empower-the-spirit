@@ -12,9 +12,9 @@ A website for Empower the Spirit of a Woman, the mentorship work of Charmaine Ho
 
 Notes prepared on the forms stay on your screen until you copy them. Mail the note, or hand it to Charmaine. The site does not email it. When she has a public inbox, put that address in `contactEmail` inside `src/lib/site.ts`.
 
-The Santa Ana address is the IRS mailing address. It is not a shelter, and groups are not held there.
+The Santa Ana address takes mail. It is not a shelter, and groups are not held there.
 
-Photos, the dove logo, and the homepage video poster live in `public/assets`. The short on the home page plays from Charmaine’s YouTube channel. It does not download the video file.
+Photos and the dove logo live in `public/assets`. The short on the home page plays from Charmaine’s YouTube channel and starts silent. It does not download the video file.
 
 ## Run it locally
 
@@ -32,11 +32,11 @@ npm run build
 
 ## Gifts
 
-Make checks payable to **Empower The Spirit Of A Women**, the legal name on the IRS record.
+Make checks payable to **Empower the Spirit of a Woman**.
 
 EIN 88-3226543. Mail to Charmaine Holland, 1450 N Tustin Ave, Ste 150, Santa Ana, CA 92705.
 
-The IRS lists the organization as a private foundation with tax-exempt status from January 2023. Deduction limits differ from gifts to a public charity.
+Gifts may be deductible. Ask a tax preparer before counting on a deduction.
 
 ## Resources
 

@@ -22,7 +22,7 @@ export function SiteHeader() {
   const open = openPath === pathname;
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border/80 bg-[#f7f1e6]/95 backdrop-blur-sm">
+    <header className="sticky top-0 z-40 border-b border-border/80 bg-[#fdfcf0]/95 backdrop-blur-sm">
       <div className="mx-auto flex h-16 max-w-6xl items-center gap-3 px-4 md:h-[4.5rem] md:px-6">
         <Link href="/" className="flex min-w-0 items-center gap-2">
           <Image

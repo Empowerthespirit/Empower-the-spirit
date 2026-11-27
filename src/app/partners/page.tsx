@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import { InquiryForm } from "@/components/inquiry-form";
 import { PageHeader } from "@/components/page-header";
+import { PhotoSlot } from "@/components/photo-slot";
 
 export const metadata: Metadata = {
   title: "For businesses",
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
 const ways = [
   {
     title: "While she is still inside",
+    photo: "Photo from a group",
     points: [
       "A skill workshop the facility will actually allow.",
       "Journals, books, hygiene, or clothing that meet the facility's rules.",
@@ -21,6 +23,7 @@ const ways = [
   },
   {
     title: "When she is out",
+    photo: "Photo from a workplace",
     points: [
       "A real interview, a paid training day, or a job.",
       "A ride to that interview.",
@@ -47,15 +50,24 @@ export default function PartnersPage() {
             house, or a woman who needs a first yes from an employer.
           </p>
           {ways.map((way) => (
-            <section key={way.title}>
-              <h2 className="text-3xl">{way.title}</h2>
-              <ul className="mt-3 space-y-2 text-base leading-7">
-                {way.points.map((point) => (
-                  <li key={point} className="border-l-2 border-primary pl-3">
-                    {point}
-                  </li>
-                ))}
-              </ul>
+            <section
+              key={way.title}
+              className="grid items-start gap-4 sm:grid-cols-[minmax(0,1fr)_9.5rem]"
+            >
+              <div>
+                <h2 className="text-3xl">{way.title}</h2>
+                <ul className="mt-3 space-y-2 text-base leading-7">
+                  {way.points.map((point) => (
+                    <li key={point} className="border-l-2 border-primary pl-3">
+                      {point}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <PhotoSlot
+                label={way.photo}
+                className="aspect-[4/5] rounded-[1.4rem]"
+              />
             </section>
           ))}
           <section className="border border-border bg-[#f0e2d0] p-5">

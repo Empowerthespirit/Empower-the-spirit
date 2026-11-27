@@ -50,14 +50,14 @@
 }
 
 :root {
-  --background: #f7f1e6;
-  --foreground: #2a160e;
-  --card: #fffaf3;
-  --card-foreground: #2a160e;
-  --popover: #fffaf3;
-  --popover-foreground: #2a160e;
-  --primary: #37180c;
-  --primary-foreground: #fbf6ee;
+  --background: #fdfcf0;
+  --foreground: #3a1e1e;
+  --card: #fffef8;
+  --card-foreground: #3a1e1e;
+  --popover: #fffef8;
+  --popover-foreground: #3a1e1e;
+  --primary: #3a1e1e;
+  --primary-foreground: #fdfcf0;
   --secondary: #f0e2d0;
   --secondary-foreground: #2a160e;
   --muted: #f0e2d0;
@@ -142,9 +142,51 @@
 }
 
 .hero-wash {
-  background:
-    radial-gradient(ellipse at 100% 0%, rgb(226 129 63 / 18%), transparent 46%),
-    radial-gradient(ellipse at 0% 100%, rgb(55 24 12 / 7%), transparent 42%);
+  background: #fdfcf0;
+}
+
+.poster {
+  font-family: var(--font-anton), Impact, "Arial Narrow", sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+
+.ticker {
+  overflow: hidden;
+  color: #e65c4f;
+}
+
+.ticker-track {
+  display: flex;
+  gap: 2.5rem;
+  width: max-content;
+  animation: ticker 28s linear infinite;
+}
+
+.ticker-track span {
+  padding-right: 2.25rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+@keyframes ticker {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: none;
+  }
 }
 
 @media print {

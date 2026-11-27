@@ -49,14 +49,9 @@ export function SiteFooter() {
             Gifts
           </p>
           <p className="mt-3 text-sm leading-6">
-            EIN {org.ein}. The IRS lists {org.legalName} as a private
-            foundation. Gifts may be deductible. Private-foundation rules differ
-            from gifts to a public charity, so ask a tax preparer before you
-            rely on a deduction.
-          </p>
-          <p className="mt-3 text-sm leading-6 text-muted-foreground">
-            Make checks payable to {org.legalName}, the legal name on the IRS
-            record.
+            Make checks payable to {org.fullName}. Write EIN {org.ein} on the
+            memo line. Gifts may be deductible. Ask a tax preparer before you
+            count on a deduction.
           </p>
         </div>
       </div>

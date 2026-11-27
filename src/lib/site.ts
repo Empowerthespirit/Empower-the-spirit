@@ -1,7 +1,6 @@
 export const org = {
   name: "Empower the Spirit",
   fullName: "Empower the Spirit of a Woman",
-  legalName: "Empower The Spirit Of A Women",
   ein: "88-3226543",
   founder: "Charmaine Holland",
   role: "Executive Director and Chaplain",
@@ -21,7 +20,7 @@ export const org = {
 
 export const mailLines = [
   org.mail.careOf,
-  org.legalName,
+  org.fullName,
   org.mail.line1,
   `${org.mail.city}, ${org.mail.state} ${org.mail.zip}`,
 ];

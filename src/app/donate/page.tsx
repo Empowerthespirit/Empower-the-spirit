@@ -44,9 +44,8 @@ export default function DonatePage() {
           <section className="border border-border bg-[#f0e2d0] p-5">
             <h2 className="text-2xl">Mail the check</h2>
             <p className="mt-2 text-base leading-7">
-              Make it payable to <strong>{org.legalName}</strong>. That is the
-              legal name on the IRS record. Write EIN {org.ein} on the memo
-              line. Do not send cash.
+              Make it payable to <strong>{org.fullName}</strong>. Write EIN{" "}
+              {org.ein} on the memo line. Do not send cash.
             </p>
             <address className="mt-3 text-base leading-7 not-italic">
               {mailLines.map((line) => (
@@ -59,11 +58,8 @@ export default function DonatePage() {
           <section>
             <h2 className="text-2xl">About the deduction</h2>
             <p className="mt-2 text-base leading-7">
-              The IRS granted tax-exempt status in January 2023 and lists{" "}
-              {org.legalName} as a private foundation, EIN {org.ein}.
-              Contributions are deductible. The limits for a private foundation
-              are different from gifts to a public charity. Ask your tax
-              preparer before you count on a deduction.
+              Gifts to {org.fullName}, EIN {org.ein}, may be deductible. Ask
+              your tax preparer before you count on a deduction.
             </p>
           </section>
         </div>
