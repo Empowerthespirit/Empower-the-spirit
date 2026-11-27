@@ -48,7 +48,7 @@ export default function MentorshipPage() {
               not have, she brings a therapist, an author, or another speaker.
             </p>
           </section>
-          <section className="border border-border bg-[#f0e2d0] p-5">
+          <section className="border border-border p-5">
             <h2 className="text-2xl">If you cannot send this yourself</h2>
             <p className="mt-2 text-base leading-7">
               Ask a counselor, a chaplain at the facility, or someone in your

@@ -19,14 +19,14 @@ export default function ResourcesPage() {
         lede="If you are out, or about to get out, start here. These programs are not run by Empower the Spirit. They are places we checked so you do not have to hunt alone. Call them yourself. If a number does not pick up, try again in the morning."
       />
       <div className="mx-auto max-w-6xl px-4 py-10 md:px-6">
-        <div className="mb-6 border border-[#37180c] bg-[#37180c] p-5 text-[#fbf6ee]">
+        <div className="mb-6 border border-border p-5">
           <p className="text-xs font-semibold tracking-[0.16em] text-[#e2813f] uppercase">
             Need a bed tonight
           </p>
           <p className="mt-2 text-2xl leading-snug font-display">
             Dial 2-1-1, or call (800) 339-6993.
           </p>
-          <p className="mt-2 text-base leading-7 text-[#fbf6ee]/85">
+          <p className="mt-2 text-base leading-7 text-muted-foreground">
             211 LA answers all day and night. Say you need a shelter in Los
             Angeles County. If you are in danger, call 911.
           </p>

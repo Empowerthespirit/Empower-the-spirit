@@ -12,7 +12,7 @@ export function PhotoSlot({
       role="img"
       aria-label={label}
       className={cn(
-        "flex items-center justify-center bg-[#efe6d4] text-[#6b5346]",
+        "flex items-center justify-center bg-muted text-muted-foreground",
         className,
       )}
     >

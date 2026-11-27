@@ -41,7 +41,7 @@ export default function DonatePage() {
               and choosing one here does not charge you.
             </p>
           </section>
-          <section className="border border-border bg-[#f0e2d0] p-5">
+          <section className="border border-border p-5">
             <h2 className="text-2xl">Mail the check</h2>
             <p className="mt-2 text-base leading-7">
               Make it payable to <strong>{org.fullName}</strong>. Write EIN{" "}

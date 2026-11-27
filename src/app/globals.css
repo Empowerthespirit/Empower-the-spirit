@@ -58,12 +58,12 @@
   --popover-foreground: #3a1e1e;
   --primary: #3a1e1e;
   --primary-foreground: #fdfcf0;
-  --secondary: #f0e2d0;
-  --secondary-foreground: #2a160e;
-  --muted: #f0e2d0;
+  --secondary: #f7f4ea;
+  --secondary-foreground: #3a1e1e;
+  --muted: #f7f4ea;
   --muted-foreground: #5c4638;
-  --accent: #f3e6d4;
-  --accent-foreground: #2a160e;
+  --accent: #f4f0e4;
+  --accent-foreground: #3a1e1e;
   --destructive: #9f2d2d;
   --border: #e0d0bc;
   --input: #d7c4ae;
@@ -155,7 +155,7 @@
   letter-spacing: -0.05em;
   line-height: 0.88;
   text-transform: uppercase;
-  animation: hero-swoop 1.15s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation: hero-swoop 2.4s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
 .poster span {
@@ -182,7 +182,7 @@
 .ticker-track {
   display: flex;
   width: max-content;
-  animation: ticker 18s linear infinite;
+  animation: ticker 36s linear infinite;
 }
 
 .ticker-track span {

@@ -4,7 +4,7 @@ const videoTitle = "When you think your mother doesn’t love you!!";
 export function SpiritVideo() {
   return (
     <figure className="mx-auto w-full max-w-[280px] sm:max-w-[320px]">
-      <div className="relative aspect-[9/16] overflow-hidden rounded-[1.6rem] bg-[#3a1e1e] shadow-[10px_12px_0_#3a1e1e]">
+      <div className="relative aspect-[9/16] overflow-hidden rounded-[1.6rem] bg-background shadow-lg">
         <iframe
           className="absolute inset-0 h-full w-full"
           src={`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&mute=1&playsinline=1&rel=0`}

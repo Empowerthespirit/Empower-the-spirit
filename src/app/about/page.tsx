@@ -19,17 +19,16 @@ export default function AboutPage() {
         title={`${org.founder} keeps her appointments.`}
         lede="She is a chaplain, a former chief financial officer, and the executive director of Empower the Spirit of a Woman. The mentorship is the work. The books, the design, and the years on Skid Row are how she learned to look a woman in the face and stay."
       />
-      <article className="mx-auto max-w-5xl px-4 py-12 md:px-6">
-        <Image
-          src="/assets/charmaine.jpg"
-          alt="Charmaine Holland"
-          width={1024}
-          height={1026}
-          priority
-          className="mx-auto h-auto w-full max-w-md"
-        />
-        <div className="mx-auto mt-12 max-w-3xl">
-          <div className="space-y-5 text-lg leading-8">
+      <article className="mx-auto max-w-3xl px-4 py-12 md:px-6">
+        <div className="space-y-5 text-lg leading-8">
+          <Image
+            src="/assets/charmaine.jpg"
+            alt="Charmaine Holland"
+            width={1024}
+            height={1026}
+            priority
+            className="float-left mt-1 mr-5 mb-3 h-auto w-44 sm:mr-6 sm:w-56"
+          />
           <p>
             Charmaine&apos;s public story starts as a teen mother. She credits
             her two sons with giving her a purpose, and she has seven
@@ -45,42 +44,49 @@ export default function AboutPage() {
             She brings therapists, authors, and speakers when a group needs
             them.
           </p>
-          </div>
-          <div className="mt-5 grid items-end gap-8 md:grid-cols-[minmax(0,1fr)_16rem]">
-            <div className="space-y-5 text-lg leading-8">
-              <p>
-                She has spent more than twenty years feeding people on Skid Row.
-                She has worked with survivors of human trafficking, and with
-                families who have someone inside, including through Essie Justice
-                Group. She has been recognized for that service, for the mentorship,
-                and for public speaking. She is also a writer and a fashion
-                designer. She treats self-expression as part of getting a life
-                back, not as a hobby on the side.
-              </p>
-              <p>
-                The values she names are transparency, honesty, and integrity. She
-                tells young women: never take it personally, you are the captain of
-                your ship, and don&apos;t let anyone block your path. She also says,
-                plainly, that God is bigger than the situation in front of you.
-                You do not have to share her faith to take the chair.
-              </p>
-            </div>
-            <figure>
-              <Image
-                src="/assets/books.jpg"
-                alt="Walking in Your Purpose and Walking with Grace, by Charmaine Holland"
-                width={1284}
-                height={1393}
-                className="h-auto w-full"
-              />
-              <figcaption className="mt-3 text-sm text-muted-foreground">
-                Walking in Your Purpose and Walking with Grace.
-              </figcaption>
-            </figure>
-          </div>
+          <figure className="float-right mt-1 mb-3 ml-5 w-44 sm:ml-6 sm:w-56">
+            <Image
+              src="/assets/books.jpg"
+              alt="Walking in Your Purpose and Walking with Grace, by Charmaine Holland"
+              width={1284}
+              height={1393}
+              className="h-auto w-full"
+            />
+            <figcaption className="mt-3 text-sm leading-6 text-muted-foreground">
+              <span className="font-bold text-foreground">
+                Walking in Your Purpose
+              </span>{" "}
+              and{" "}
+              <span className="font-bold text-foreground">
+                Walking with Grace
+              </span>
+              .
+            </figcaption>
+          </figure>
+          <p>
+            She has spent more than twenty years feeding people on Skid Row.
+            She has worked with survivors of human trafficking, and with
+            families who have someone inside, including through Essie Justice
+            Group. She has been recognized for that service, for the mentorship,
+            and for public speaking. She is also a writer and a fashion
+            designer. She treats self-expression as part of getting a life
+            back, not as a hobby on the side.
+          </p>
+          <p>
+            The values she names are transparency, honesty, and integrity. She
+            tells young women:{" "}
+            <em>
+              never take it personally, you are the captain of your ship, and
+              don&apos;t let anyone block your path.
+            </em>{" "}
+            She also says, plainly, that{" "}
+            <em>God is bigger than the situation in front of you.</em> You
+            do not have to share her faith to take the chair.
+          </p>
+        </div>
 
-        <figure className="mt-10 border-y border-border py-8">
-          <blockquote className="font-display text-3xl leading-snug">
+        <figure className="clear-both mt-10 border-y border-border py-8">
+          <blockquote className="font-display text-3xl leading-snug italic">
             “No matter what you&apos;re going through, God has something much
             greater for you.”
           </blockquote>
@@ -106,7 +112,6 @@ export default function AboutPage() {
           <Link href="/donate" className="text-link text-base">
             Support the visits
           </Link>
-        </div>
         </div>
       </article>
     </>

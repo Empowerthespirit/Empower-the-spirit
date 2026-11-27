@@ -66,7 +66,7 @@ export default function HomePage() {
           </div>
         </div>
         <p className="sr-only">Empower, transform, restore.</p>
-        <div className="relative h-52 w-full overflow-hidden bg-[#cfc6b4] sm:h-64 md:h-80">
+        <div className="relative h-52 w-full overflow-hidden bg-background sm:h-64 md:h-80">
           <Image
             src="/assets/hero-home.jpg"
             alt="Women seated together, looking ahead"
@@ -80,20 +80,20 @@ export default function HomePage() {
 
       <section className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-14 md:px-6 lg:grid-cols-[1.15fr_0.85fr]">
         <div>
-          <p className="inline-flex rounded-full bg-[#3a1e1e] px-4 py-1.5 text-xs font-semibold tracking-[0.18em] text-[#fdfcf0] uppercase">
+          <p className="text-xl font-semibold tracking-[0.14em] text-[#e65c4f] uppercase">
             Our mission
           </p>
-          <p className="mt-6 max-w-xl text-lg leading-8 text-pretty">
+          <p className="mt-6 max-w-3xl text-[2.25rem] leading-snug text-pretty">
             We are dedicated to transforming the lives of incarcerated women,
             through community empowerment, transformative programs, and
             advocacy. Our mission is to provide the tools and support necessary
             for lasting change and community service.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:gap-8">
-            <Link href="/mentorship" className="text-link text-base">
+            <Link href="/mentorship" className="text-link text-xl">
               Ask for mentorship
             </Link>
-            <Link href="/partners" className="text-link text-base">
+            <Link href="/partners" className="text-link text-xl">
               I have a business
             </Link>
           </div>
@@ -200,22 +200,22 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="border-y border-[#3a1e1e] bg-[#3a1e1e] text-[#fdfcf0]">
+      <section className="border-y border-border">
         <div className="mx-auto grid max-w-6xl gap-8 px-4 py-14 md:px-6 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
           <div>
             <p className="text-xs font-semibold tracking-[0.18em] text-[#e65c4f] uppercase">
               From Charmaine
             </p>
-            <blockquote className="mt-4 text-3xl leading-snug font-semibold sm:text-4xl">
+            <blockquote className="mt-4 text-3xl leading-snug font-semibold italic sm:text-4xl">
               “You are the captain of your ship, and don&apos;t let anyone block
               your path.”
             </blockquote>
           </div>
           <div className="flex flex-col gap-4">
-            <Link href="/about" className="text-link text-base text-[#fdfcf0]">
+            <Link href="/about" className="text-link text-base">
               Read her story
             </Link>
-            <Link href="/resources" className="text-link text-base text-[#fdfcf0]">
+            <Link href="/resources" className="text-link text-base">
               Find a bed or a job
             </Link>
           </div>

@@ -70,7 +70,7 @@ export default function PartnersPage() {
               />
             </section>
           ))}
-          <section className="border border-border bg-[#f0e2d0] p-5">
+          <section className="border border-border p-5">
             <h2 className="text-2xl">What she will not trade</h2>
             <p className="mt-2 text-base leading-7">
               No photos of the women for your marketing. No tour of their

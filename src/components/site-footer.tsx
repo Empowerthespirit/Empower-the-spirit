@@ -4,7 +4,7 @@ import { mailLines, nav, org } from "@/lib/site";
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-border bg-[#f0e2d0] text-foreground">
+    <footer className="border-t border-border text-foreground">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 md:grid-cols-[1.4fr_1fr_1fr] md:px-6">
         <div>
           <p className="font-display text-2xl">{org.fullName}</p>
