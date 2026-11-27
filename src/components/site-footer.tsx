@@ -69,7 +69,7 @@ export function SiteFooter() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={item.label}
-                  className="flex size-10 items-center justify-center rounded-full border border-border text-foreground hover:border-[#e65c4f] hover:text-[#e65c4f]"
+                  className="flex size-10 items-center justify-center rounded-full border border-border hover:bg-accent"
                 >
                   <SocialIcon name={item.label} />
                 </a>
