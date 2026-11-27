@@ -10,7 +10,7 @@ export function SiteFooter() {
           <p className="font-display text-2xl">{org.fullName}</p>
           <p className="mt-3 max-w-sm text-sm leading-6 text-muted-foreground">
             Mentorship for women who are incarcerated, living in transitional
-            housing, or finding their footing back in Los Angeles County.
+            housing, or finding their footing back in Los Angeles County.{" "}
             {org.founder} is {org.role.toLowerCase()}.
           </p>
           <address className="mt-4 text-sm leading-6 not-italic">

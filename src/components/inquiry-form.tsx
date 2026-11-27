@@ -246,6 +246,8 @@ export function InquiryForm({ kind }: { kind: InquiryKind }) {
   return (
     <form
       className="border border-border bg-card p-5 md:p-7"
+      method="post"
+      action="#"
       noValidate
       onSubmit={(event) => {
         event.preventDefault();
@@ -290,7 +292,6 @@ export function InquiryForm({ kind }: { kind: InquiryKind }) {
         >
           <Input
             id="name"
-            name="name"
             autoComplete="name"
             value={values.name ?? ""}
             aria-invalid={Boolean(errors.name)}
