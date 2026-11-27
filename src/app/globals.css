@@ -150,20 +150,16 @@
 }
 
 .poster {
-  display: flex;
-  width: max-content;
   font-family: var(--font-barlow), "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-weight: 800;
   letter-spacing: -0.05em;
   line-height: 0.88;
   text-transform: uppercase;
-  white-space: nowrap;
-  animation: hero-shift 18s linear infinite;
+  animation: hero-swoop 1.15s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
 .poster span {
   display: inline-block;
-  padding-right: 2.6em;
   transform: scaleX(1.08);
   transform-origin: left center;
 }
@@ -206,12 +202,14 @@
   }
 }
 
-@keyframes hero-shift {
+@keyframes hero-swoop {
   from {
-    transform: translateX(0);
+    opacity: 0;
+    transform: translate3d(-14%, 130%, 0) rotate(-8deg);
   }
   to {
-    transform: translateX(-50%);
+    opacity: 1;
+    transform: none;
   }
 }
 

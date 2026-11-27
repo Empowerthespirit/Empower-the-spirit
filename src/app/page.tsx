@@ -51,10 +51,9 @@ export default function HomePage() {
   return (
     <>
       <section className="border-b border-border">
-        <div className="hero-shift pt-8 md:pt-12">
-          <h1 className="poster text-[clamp(8.1rem,25.8vw,19.5rem)] text-[#3a1e1e]">
+        <div className="hero-shift mx-auto max-w-6xl px-4 pt-8 md:px-6 md:pt-12">
+          <h1 className="poster text-[clamp(4.05rem,12.9vw,9.75rem)] text-[#3a1e1e]">
             <span>Empower the Spirit of a Woman</span>
-            <span aria-hidden="true">Empower the Spirit of a Woman</span>
           </h1>
         </div>
         <div
@@ -135,7 +134,7 @@ export default function HomePage() {
           alt="A woman standing by a fence"
           width={1376}
           height={768}
-          className="mt-6 h-auto w-full"
+          className="mt-6 h-auto w-1/2"
         />
         <div className="mt-8 grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
           {[
