@@ -70,44 +70,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-4 py-14 md:px-6">
-        <h2 className="text-4xl uppercase tracking-[0.04em] sm:text-5xl">
-          Our care model
-        </h2>
-        <Image
-          src="/assets/care-model.jpg"
-          alt="A woman standing by a fence"
-          width={1376}
-          height={768}
-          priority
-          className="mt-6 h-auto w-full"
-        />
-        <div className="mt-10 grid items-start gap-6 md:grid-cols-2">
-          <Image
-            src="/assets/charmaine.jpg"
-            alt="Charmaine Holland"
-            width={1024}
-            height={1026}
-            className="h-auto w-full"
-          />
-          <figure>
-            <Image
-              src="/assets/books.jpg"
-              alt="Walking in Your Purpose and Walking with Grace, by Charmaine Holland"
-              width={1284}
-              height={1393}
-              className="h-auto w-full"
-            />
-            <figcaption className="mt-3 text-sm leading-6 text-muted-foreground">
-              Walking in Your Purpose and Walking with Grace.{" "}
-              <Link href="/about" className="text-link">
-                Read her story
-              </Link>
-            </figcaption>
-          </figure>
-        </div>
-      </section>
-
       <section className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-14 md:px-6 lg:grid-cols-[1.15fr_0.85fr]">
         <div>
           <p className="inline-flex rounded-full bg-[#3a1e1e] px-4 py-1.5 text-xs font-semibold tracking-[0.18em] text-[#fdfcf0] uppercase">
@@ -156,7 +118,17 @@ export default function HomePage() {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 py-14 md:px-6">
-        <div className="grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
+        <h2 className="text-4xl uppercase tracking-[0.04em] sm:text-5xl">
+          Our care model
+        </h2>
+        <Image
+          src="/assets/care-model.jpg"
+          alt="A woman standing by a fence"
+          width={1376}
+          height={768}
+          className="mt-6 h-auto w-full"
+        />
+        <div className="mt-8 grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
           {[
             [
               "If you are inside",
