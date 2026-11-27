@@ -145,13 +145,27 @@
   background: #fdfcf0;
 }
 
+.hero-shift {
+  overflow: hidden;
+}
+
 .poster {
+  display: flex;
+  width: max-content;
   font-family: var(--font-barlow), "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-weight: 800;
-  letter-spacing: -0.02em;
-  line-height: 0.92;
+  letter-spacing: -0.05em;
+  line-height: 0.88;
   text-transform: uppercase;
-  animation: hero-reveal 1.15s cubic-bezier(0.22, 1, 0.36, 1) both;
+  white-space: nowrap;
+  animation: hero-shift 18s linear infinite;
+}
+
+.poster span {
+  display: inline-block;
+  padding-right: 2.6em;
+  transform: scaleX(1.08);
+  transform-origin: left center;
 }
 
 .text-link {
@@ -176,9 +190,9 @@
 }
 
 .ticker-track span {
-  font-size: 1.2rem;
-  font-weight: 800;
-  letter-spacing: 0.14em;
+  font-size: 2.4rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   white-space: nowrap;
 }
@@ -192,14 +206,12 @@
   }
 }
 
-@keyframes hero-reveal {
+@keyframes hero-shift {
   from {
-    clip-path: inset(0 0 100% 0);
-    transform: translateY(0.35em);
+    transform: translateX(0);
   }
   to {
-    clip-path: inset(0 0 0 0);
-    transform: none;
+    transform: translateX(-50%);
   }
 }
 

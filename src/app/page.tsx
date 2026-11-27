@@ -51,9 +51,10 @@ export default function HomePage() {
   return (
     <>
       <section className="border-b border-border">
-        <div className="mx-auto max-w-6xl px-4 pt-8 md:px-6 md:pt-12">
-          <h1 className="poster text-[clamp(2.7rem,8.6vw,6.5rem)] text-[#3a1e1e]">
-            Empower the Spirit of a Woman
+        <div className="hero-shift pt-8 md:pt-12">
+          <h1 className="poster text-[clamp(8.1rem,25.8vw,19.5rem)] text-[#3a1e1e]">
+            <span>Empower the Spirit of a Woman</span>
+            <span aria-hidden="true">Empower the Spirit of a Woman</span>
           </h1>
         </div>
         <div
