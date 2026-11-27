@@ -1,6 +1,7 @@
 import Link from "next/link";
 
-import { mailLines, nav, org } from "@/lib/site";
+import { mailLines, nav, org, social } from "@/lib/site";
+import { SocialIcon } from "@/components/social-icon";
 
 export function SiteFooter() {
   return (
@@ -55,7 +56,29 @@ export function SiteFooter() {
           </p>
         </div>
       </div>
-      <div id="privacy" className="border-t border-border/80 px-4 py-8 md:px-6">
+      <div className="border-t border-border/80 px-4 py-6 md:px-6">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-4">
+          <p className="text-xs font-semibold tracking-[0.16em] uppercase">
+            Follow
+          </p>
+          <ul className="flex items-center gap-3">
+            {social.map((item) => (
+              <li key={item.href}>
+                <a
+                  href={item.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={item.label}
+                  className="flex size-10 items-center justify-center rounded-full border border-border text-foreground hover:border-[#e65c4f] hover:text-[#e65c4f]"
+                >
+                  <SocialIcon name={item.label} />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      <div id="privacy" className="border-t border-border/80 bg-[#f0e2d0] px-4 py-8 md:px-6">
         <div className="mx-auto max-w-6xl">
           <p className="text-xs font-semibold tracking-[0.16em] uppercase">
             Privacy

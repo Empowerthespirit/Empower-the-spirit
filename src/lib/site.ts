@@ -25,6 +25,21 @@ export const mailLines = [
   `${org.mail.city}, ${org.mail.state} ${org.mail.zip}`,
 ];
 
+export const social = [
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/charmainehollannd/",
+  },
+  {
+    label: "YouTube",
+    href: "https://www.youtube.com/@Charmaine.Holland",
+  },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/charmaine-holland-279a45213",
+  },
+] as const;
+
 export const nav = [
   { href: "/mentorship", label: "Mentorship" },
   { href: "/partners", label: "Businesses" },
