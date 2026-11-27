@@ -102,7 +102,9 @@ export default function HomePage() {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 py-14 md:px-6">
-        <h2 className="text-4xl sm:text-5xl">Transformative impact</h2>
+        <h2 className="text-4xl uppercase tracking-[0.04em] sm:text-5xl">
+          Transformative impact
+        </h2>
         <div className="mt-8 grid gap-6 md:grid-cols-3">
           {impact.map(([title, body, href, label, photo]) => (
             <article key={title} className="flex flex-col">
