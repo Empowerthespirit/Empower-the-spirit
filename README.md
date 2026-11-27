@@ -40,4 +40,4 @@ Gifts may be deductible. Ask a tax preparer before counting on a deduction.
 
 ## Resources
 
-Phone numbers, addresses, and hours were checked in November 2026 against each program's public pages and the Los Angeles County POWR page. Call before you go.
+Phone numbers, addresses, and hours came from each program's public pages and the Los Angeles County POWR page.

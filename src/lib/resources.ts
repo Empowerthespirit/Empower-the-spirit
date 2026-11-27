@@ -1,5 +1,3 @@
-export const resourcesChecked = "November 2026";
-
 export type ResourceTag = "shelter" | "work" | "county";
 
 export type ResourcePhone = {

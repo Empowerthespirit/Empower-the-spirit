@@ -39,9 +39,7 @@ export default function ResourcesPage() {
         <ResourceBoard resources={resources} />
         <p className="mt-8 max-w-2xl text-sm leading-6 text-muted-foreground">
           Empower the Spirit cannot reserve a bed or a job at these
-          organizations. Rules, hours, and openings change. The details on this
-          page were checked in November 2026 against each program&apos;s own
-          site or the county&apos;s page.
+          organizations. Rules, hours, and openings change.
         </p>
       </div>
     </>

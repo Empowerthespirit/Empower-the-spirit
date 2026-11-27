@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-import { buttonVariants } from "@/components/ui/button";
 
 export const metadata: Metadata = {
   title: "Page not found",
@@ -20,7 +19,7 @@ export default function NotFound() {
       </p>
       <Link
         href="/"
-        className={buttonVariants({ className: "mt-6 h-11 px-4 text-base" })}
+        className="text-link mt-6 inline-block text-base"
       >
         Back home
       </Link>

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 
 import { PageHeader } from "@/components/page-header";
-import { buttonVariants } from "@/components/ui/button";
 import { org } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -16,11 +16,20 @@ export default function AboutPage() {
     <>
       <PageHeader
         kicker="About"
-        title={`${org.founder} keeps the appointment.`}
+        title={`${org.founder} keeps her appointments.`}
         lede="She is a chaplain, a former chief financial officer, and the executive director of Empower the Spirit of a Woman. The mentorship is the work. The books, the design, and the years on Skid Row are how she learned to look a woman in the face and stay."
       />
       <article className="mx-auto max-w-3xl px-4 py-12 md:px-6">
-        <div className="space-y-5 text-lg leading-8">
+        <div>
+          <Image
+            src="/assets/charmaine.jpg"
+            alt="Charmaine Holland"
+            width={1024}
+            height={1026}
+            priority
+            className="mb-6 w-48 md:float-left md:mr-8 md:mb-4 md:w-56"
+          />
+          <div className="space-y-5 text-lg leading-8">
           <p>
             Charmaine&apos;s public story starts as a teen mother. She credits
             her two sons with giving her a purpose, and she has seven
@@ -52,7 +61,22 @@ export default function AboutPage() {
             plainly, that God is bigger than the situation in front of you.
             You do not have to share her faith to take the chair.
           </p>
+          </div>
+          <div className="clear-both" />
         </div>
+
+        <figure className="mt-12">
+          <Image
+            src="/assets/books.jpg"
+            alt="Walking in Your Purpose and Walking with Grace, by Charmaine Holland"
+            width={1284}
+            height={1393}
+            className="w-full"
+          />
+          <figcaption className="mt-3 text-sm text-muted-foreground">
+            Walking in Your Purpose and Walking with Grace.
+          </figcaption>
+        </figure>
 
         <figure className="mt-10 border-y border-border py-8">
           <blockquote className="font-display text-3xl leading-snug">
@@ -60,7 +84,7 @@ export default function AboutPage() {
             greater for you.”
           </blockquote>
           <figcaption className="mt-3 text-sm text-muted-foreground">
-            Charmaine Holland, in a published interview about the work.
+            Charmaine Holland, in a published interview about the work she does.
           </figcaption>
         </figure>
 
@@ -78,10 +102,7 @@ export default function AboutPage() {
         </div>
 
         <div className="mt-10">
-          <Link
-            href="/donate"
-            className={buttonVariants({ className: "h-12 px-5 text-base" })}
-          >
+          <Link href="/donate" className="text-link text-base">
             Support the visits
           </Link>
         </div>

@@ -55,10 +55,6 @@ export function SiteFooter() {
           </p>
         </div>
       </div>
-      <div className="border-t border-border/80 px-4 py-4 text-center text-xs text-muted-foreground md:px-6">
-        Resource phones and addresses were checked in November 2026. Call
-        before you go. Programs change their rules.
-      </div>
     </footer>
   );
 }

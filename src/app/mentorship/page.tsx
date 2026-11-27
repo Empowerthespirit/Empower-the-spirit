@@ -53,7 +53,7 @@ export default function MentorshipPage() {
             <p className="mt-2 text-base leading-7">
               Ask a counselor, a chaplain at the facility, or someone in your
               family to mail the note. Put your first name on it and where you
-              are. Charmaine reads the mail at the Santa Ana address.
+              are.
             </p>
           </section>
         </div>

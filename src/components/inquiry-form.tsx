@@ -287,7 +287,6 @@ export function InquiryForm({ kind }: { kind: InquiryKind }) {
         <Field
           id="name"
           label="Your name"
-          hint="A first name is enough."
           error={errors.name}
         >
           <Input

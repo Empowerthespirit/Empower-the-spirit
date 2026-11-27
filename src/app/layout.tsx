@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Anton, Fraunces, Outfit } from "next/font/google";
+import { Barlow } from "next/font/google";
 
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
@@ -7,20 +7,10 @@ import { org } from "@/lib/site";
 
 import "./globals.css";
 
-const outfit = Outfit({
+const barlow = Barlow({
   subsets: ["latin"],
-  variable: "--font-outfit",
-});
-
-const fraunces = Fraunces({
-  subsets: ["latin"],
-  variable: "--font-fraunces",
-});
-
-const anton = Anton({
-  weight: "400",
-  subsets: ["latin"],
-  variable: "--font-anton",
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-barlow",
 });
 
 export const metadata: Metadata = {
@@ -36,7 +26,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${outfit.variable} ${fraunces.variable} ${anton.variable} h-full antialiased`}
+      className={`${barlow.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
         <a

@@ -4,8 +4,6 @@ import Link from "next/link";
 
 import { PhotoSlot } from "@/components/photo-slot";
 import { SpiritVideo } from "@/components/spirit-video";
-import { buttonVariants } from "@/components/ui/button";
-import { org } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: {
@@ -15,7 +13,7 @@ export const metadata: Metadata = {
     "Transforming the lives of incarcerated women through community empowerment, mentorship, advocacy, and practical help in Los Angeles County.",
 };
 
-const ticker = Array.from({ length: 8 }, () => "Empower • Transform • Restore");
+const marquee = "Empower  •  Transform  •  Restore  •  ".repeat(4);
 
 const impact = [
   [
@@ -55,13 +53,12 @@ export default function HomePage() {
           aria-hidden="true"
         >
           <div className="ticker-track">
-            {ticker.map((line, index) => (
-              <span key={index}>{line}</span>
-            ))}
+            <span>{marquee}</span>
+            <span>{marquee}</span>
           </div>
         </div>
         <p className="sr-only">Empower, transform, restore.</p>
-        <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#cfc6b4]">
+        <div className="relative aspect-[32/9] w-full overflow-hidden bg-[#cfc6b4]">
           <Image
             src="/assets/hero-home.jpg"
             alt="Women seated together, looking ahead"
@@ -79,28 +76,16 @@ export default function HomePage() {
             Our mission
           </p>
           <p className="mt-6 max-w-xl text-lg leading-8 text-pretty">
-            We are dedicated to transforming the lives of incarcerated women
+            We are dedicated to transforming the lives of incarcerated women,
             through community empowerment, transformative programs, and
-            advocacy. {org.founder} meets them one to one, leads motivational
-            groups in transitional housing, and asks local businesses how their
-            work can serve the ladies inside and out.
+            advocacy. Our mission is to provide the tools and support necessary
+            for lasting change and community service.
           </p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <Link
-              href="/mentorship"
-              className={buttonVariants({
-                className: "h-12 rounded-full px-5 text-base",
-              })}
-            >
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:gap-8">
+            <Link href="/mentorship" className="text-link text-base">
               Ask for mentorship
             </Link>
-            <Link
-              href="/partners"
-              className={buttonVariants({
-                variant: "outline",
-                className: "h-12 rounded-full bg-card px-5 text-base",
-              })}
-            >
+            <Link href="/partners" className="text-link text-base">
               I have a business
             </Link>
           </div>
@@ -133,13 +118,17 @@ export default function HomePage() {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 py-14 md:px-6">
-        <div className="max-w-2xl">
-          <p className="text-xs font-semibold tracking-[0.18em] text-[#e65c4f] uppercase">
-            Who this is for
-          </p>
-          <h2 className="mt-3 text-3xl sm:text-4xl">
-            A woman is more than the worst day of her life.
-          </h2>
+        <h2 className="text-4xl uppercase tracking-[0.04em] sm:text-5xl">
+          Our care model
+        </h2>
+        <div className="relative mt-6 aspect-[16/9] w-full overflow-hidden">
+          <Image
+            src="/assets/care-model.jpg"
+            alt="A woman standing by a fence"
+            fill
+            sizes="(min-width: 1152px) 1152px, 100vw"
+            className="object-cover object-[center_30%]"
+          />
         </div>
         <div className="mt-8 grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
           {[
@@ -202,29 +191,16 @@ export default function HomePage() {
             <p className="text-xs font-semibold tracking-[0.18em] text-[#e65c4f] uppercase">
               From Charmaine
             </p>
-            <blockquote className="mt-4 font-display text-3xl leading-snug sm:text-4xl">
+            <blockquote className="mt-4 text-3xl leading-snug font-semibold sm:text-4xl">
               “You are the captain of your ship, and don&apos;t let anyone block
               your path.”
             </blockquote>
-            <p className="mt-4 text-sm text-[#fdfcf0]/80">
-              She said that to young women entering this work. The same line is
-              what she offers the women she sits with.
-            </p>
           </div>
-          <div className="flex flex-col gap-3">
-            <Link
-              href="/about"
-              className={buttonVariants({
-                variant: "secondary",
-                className: "h-12 px-5 text-base",
-              })}
-            >
+          <div className="flex flex-col gap-4">
+            <Link href="/about" className="text-link text-base text-[#fdfcf0]">
               Read her story
             </Link>
-            <Link
-              href="/resources"
-              className="inline-flex h-12 items-center justify-center border border-[#e65c4f]/70 px-5 text-base text-[#fdfcf0]"
-            >
+            <Link href="/resources" className="text-link text-base text-[#fdfcf0]">
               Find a bed or a job
             </Link>
           </div>

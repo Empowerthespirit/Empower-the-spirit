@@ -3,10 +3,9 @@
 import { useMemo, useState } from "react";
 
 import { Badge } from "@/components/ui/badge";
-import { Button, buttonVariants } from "@/components/ui/button";
+import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import {
-  resourcesChecked,
   tagLabels,
   type Resource,
   type ResourceTag,
@@ -92,7 +91,7 @@ export function ResourceBoard({ resources }: { resources: Resource[] }) {
       </div>
 
       <p className="mt-4 text-sm text-muted-foreground">
-        Showing {visible.length} of {resources.length}. Checked {resourcesChecked}.
+        Showing {visible.length} of {resources.length}.
       </p>
 
       {visible.length === 0 ? (
@@ -172,9 +171,7 @@ export function ResourceBoard({ resources }: { resources: Resource[] }) {
                   <a
                     key={phone.tel + phone.label}
                     href={`tel:${phone.tel}`}
-                    className={buttonVariants({
-                      className: "h-11 justify-center px-4 text-base",
-                    })}
+                    className="text-link text-base"
                   >
                     {phone.label}: {phone.display}
                   </a>

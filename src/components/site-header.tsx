@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { Menu } from "lucide-react";
 
-import { Button, buttonVariants } from "@/components/ui/button";
+import { Button } from "@/components/ui/button";
 import {
   Sheet,
   SheetContent,
@@ -58,12 +58,7 @@ export function SiteHeader() {
         </nav>
 
         <div className="ml-auto flex items-center gap-2">
-          <Link
-            href="/donate"
-            className={buttonVariants({
-              className: "h-10 px-3.5 text-sm md:h-11 md:px-4 md:text-base",
-            })}
-          >
+          <Link href="/donate" className="text-link text-sm md:text-base">
             Donate
           </Link>
           <Sheet
