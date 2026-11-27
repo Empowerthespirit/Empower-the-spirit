@@ -19,16 +19,31 @@ export default function AboutPage() {
         title={`${org.founder} keeps her appointments.`}
         lede="She is a chaplain, a former chief financial officer, and the executive director of Empower the Spirit of a Woman. The mentorship is the work. The books, the design, and the years on Skid Row are how she learned to look a woman in the face and stay."
       />
-      <article className="mx-auto max-w-3xl px-4 py-12 md:px-6">
-        <div>
+      <article className="mx-auto max-w-5xl px-4 py-12 md:px-6">
+        <div className="grid items-start gap-6 md:grid-cols-2">
           <Image
             src="/assets/charmaine.jpg"
             alt="Charmaine Holland"
             width={1024}
             height={1026}
             priority
-            className="mb-6 w-48 md:float-left md:mr-8 md:mb-4 md:w-56"
+            className="h-auto w-full"
           />
+          <figure>
+            <Image
+              src="/assets/books.jpg"
+              alt="Walking in Your Purpose and Walking with Grace, by Charmaine Holland"
+              width={1284}
+              height={1393}
+              priority
+              className="h-auto w-full"
+            />
+            <figcaption className="mt-3 text-sm text-muted-foreground">
+              Walking in Your Purpose and Walking with Grace.
+            </figcaption>
+          </figure>
+        </div>
+        <div className="mx-auto mt-12 max-w-3xl">
           <div className="space-y-5 text-lg leading-8">
           <p>
             Charmaine&apos;s public story starts as a teen mother. She credits
@@ -62,21 +77,6 @@ export default function AboutPage() {
             You do not have to share her faith to take the chair.
           </p>
           </div>
-          <div className="clear-both" />
-        </div>
-
-        <figure className="mt-12">
-          <Image
-            src="/assets/books.jpg"
-            alt="Walking in Your Purpose and Walking with Grace, by Charmaine Holland"
-            width={1284}
-            height={1393}
-            className="w-full"
-          />
-          <figcaption className="mt-3 text-sm text-muted-foreground">
-            Walking in Your Purpose and Walking with Grace.
-          </figcaption>
-        </figure>
 
         <figure className="mt-10 border-y border-border py-8">
           <blockquote className="font-display text-3xl leading-snug">
@@ -105,6 +105,7 @@ export default function AboutPage() {
           <Link href="/donate" className="text-link text-base">
             Support the visits
           </Link>
+        </div>
         </div>
       </article>
     </>

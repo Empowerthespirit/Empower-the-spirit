@@ -58,15 +58,53 @@ export default function HomePage() {
           </div>
         </div>
         <p className="sr-only">Empower, transform, restore.</p>
-        <div className="relative aspect-[32/9] w-full overflow-hidden bg-[#cfc6b4]">
+        <div className="relative h-52 w-full overflow-hidden bg-[#cfc6b4] sm:h-64 md:h-80">
           <Image
             src="/assets/hero-home.jpg"
             alt="Women seated together, looking ahead"
             fill
             priority
             sizes="100vw"
-            className="object-cover object-center"
+            className="object-cover object-[center_40%]"
           />
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 py-14 md:px-6">
+        <h2 className="text-4xl uppercase tracking-[0.04em] sm:text-5xl">
+          Our care model
+        </h2>
+        <Image
+          src="/assets/care-model.jpg"
+          alt="A woman standing by a fence"
+          width={1376}
+          height={768}
+          priority
+          className="mt-6 h-auto w-full"
+        />
+        <div className="mt-10 grid items-start gap-6 md:grid-cols-2">
+          <Image
+            src="/assets/charmaine.jpg"
+            alt="Charmaine Holland"
+            width={1024}
+            height={1026}
+            className="h-auto w-full"
+          />
+          <figure>
+            <Image
+              src="/assets/books.jpg"
+              alt="Walking in Your Purpose and Walking with Grace, by Charmaine Holland"
+              width={1284}
+              height={1393}
+              className="h-auto w-full"
+            />
+            <figcaption className="mt-3 text-sm leading-6 text-muted-foreground">
+              Walking in Your Purpose and Walking with Grace.{" "}
+              <Link href="/about" className="text-link">
+                Read her story
+              </Link>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
@@ -118,19 +156,7 @@ export default function HomePage() {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 py-14 md:px-6">
-        <h2 className="text-4xl uppercase tracking-[0.04em] sm:text-5xl">
-          Our care model
-        </h2>
-        <div className="relative mt-6 aspect-[16/9] w-full overflow-hidden">
-          <Image
-            src="/assets/care-model.jpg"
-            alt="A woman standing by a fence"
-            fill
-            sizes="(min-width: 1152px) 1152px, 100vw"
-            className="object-cover object-[center_30%]"
-          />
-        </div>
-        <div className="mt-8 grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
           {[
             [
               "If you are inside",

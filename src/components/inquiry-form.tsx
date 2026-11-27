@@ -184,7 +184,8 @@ export function InquiryForm({ kind }: { kind: InquiryKind }) {
         <h2 className="mt-2 text-3xl">The office does not have this yet.</h2>
         <p className="mt-3 text-base leading-7 text-muted-foreground">
           Copy it, mail it, or put it in Charmaine&apos;s hand at a group or an
-          event. Nothing on this form is emailed.
+          event. Nothing on this form is emailed. The words stay on this screen
+          until you clear them or leave the page.
         </p>
         <pre
           ref={letterRef}
@@ -229,11 +230,14 @@ export function InquiryForm({ kind }: { kind: InquiryKind }) {
             className="h-11 bg-card px-4 text-base"
             onClick={() => {
               setLetter(null);
+              setValues({});
+              setErrors({});
+              setRefCode("");
               setCopied(false);
               setCopyError(false);
             }}
           >
-            Write another note
+            Clear this note
           </Button>
         </div>
         <p className="mt-4 text-sm leading-6">
@@ -261,11 +265,17 @@ export function InquiryForm({ kind }: { kind: InquiryKind }) {
         const code = makeRef();
         setRefCode(code);
         setLetter(buildLetter(values, code));
+        setValues({});
+        setErrors({});
       }}
     >
       <h2 className="text-3xl">{headingFor(kind)}</h2>
       <p className="mt-2 text-sm leading-6 text-muted-foreground">
-        {introFor(kind)}
+        {introFor(kind)} What you type stays on this screen until you clear it
+        or leave the page. It is not emailed.{" "}
+        <a href="#privacy" className="underline underline-offset-4">
+          Privacy note
+        </a>
       </p>
 
       {errorList.length > 0 ? (

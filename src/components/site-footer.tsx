@@ -55,6 +55,22 @@ export function SiteFooter() {
           </p>
         </div>
       </div>
+      <div id="privacy" className="border-t border-border/80 px-4 py-8 md:px-6">
+        <div className="mx-auto max-w-6xl">
+          <p className="text-xs font-semibold tracking-[0.16em] uppercase">
+            Privacy
+          </p>
+          <p className="mt-3 max-w-3xl text-sm leading-6">
+            Notes written on Mentorship, Businesses, Volunteer, and Donate stay
+            in this browser. This site does not email them, save them, or send
+            them to anyone. A note can include where a woman is, a facility
+            name, and a phone number. Write only what Charmaine needs in order
+            to answer. Copy the note, then clear it from the screen. Mail it,
+            or hand it to her. Leaving the page clears it too. This site does
+            not ask you to sign in, and it does not sell what you type.
+          </p>
+        </div>
+      </div>
     </footer>
   );
 }
