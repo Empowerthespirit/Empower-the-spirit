@@ -147,10 +147,11 @@
 
 .poster {
   font-family: var(--font-barlow), "Helvetica Neue", Helvetica, Arial, sans-serif;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  line-height: 0.95;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 0.92;
   text-transform: uppercase;
+  animation: hero-reveal 1.15s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .text-link {
@@ -175,9 +176,9 @@
 }
 
 .ticker-track span {
-  font-size: 1.15rem;
-  font-weight: 700;
-  letter-spacing: 0.18em;
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   white-space: nowrap;
 }
@@ -191,8 +192,20 @@
   }
 }
 
+@keyframes hero-reveal {
+  from {
+    clip-path: inset(0 0 100% 0);
+    transform: translateY(0.35em);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+    transform: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .ticker-track {
+  .ticker-track,
+  .poster {
     animation: none;
   }
 }

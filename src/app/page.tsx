@@ -1,6 +1,14 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import {
+  Briefcase,
+  DoorClosed,
+  Gift,
+  HandHeart,
+  Home,
+  Sunrise,
+} from "lucide-react";
 
 import { PhotoSlot } from "@/components/photo-slot";
 import { SpiritVideo } from "@/components/spirit-video";
@@ -130,53 +138,60 @@ export default function HomePage() {
         />
         <div className="mt-8 grid gap-px border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
           {[
-            [
-              "If you are inside",
-              "Ask for a mentor. If you cannot send a letter yourself, ask someone you trust to mail one.",
-              "/mentorship",
-              "Request mentorship",
-            ],
-            [
-              "If you live in a transitional house",
-              "The groups happen where you live. Ask staff when Charmaine is coming, or send a note.",
-              "/mentorship",
-              "See the groups",
-            ],
-            [
-              "If you just got out",
-              "Seven Los Angeles County programs for a bed, a job, or a case manager. Call them yourself.",
-              "/resources",
-              "Open the list",
-            ],
-            [
-              "If you run a business",
-              "Tell her what you already do. She will look for a way it can serve a woman inside or out.",
-              "/partners",
-              "Tell her what you do",
-            ],
-            [
-              "If you can show up",
-              "Volunteers come to meet the women. A facility has to clear you. Come back more than once.",
-              "/volunteer",
-              "Volunteer",
-            ],
-            [
-              "If you can give",
-              "A check in the mail covers journals, bus fare, and the cost of getting to the visits.",
-              "/donate",
-              "Give",
-            ],
-          ].map(([title, body, href, label]) => (
-            <article key={title} className="flex flex-col bg-background p-5">
-              <h3 className="text-2xl">{title}</h3>
+            {
+              icon: DoorClosed,
+              title: "If you are inside",
+              body: "Ask for a mentor. If you cannot send a letter yourself, ask someone you trust to mail one.",
+              href: "/mentorship",
+              label: "Request mentorship",
+            },
+            {
+              icon: Home,
+              title: "If you live in a transitional house",
+              body: "The groups happen where you live. Ask staff when Charmaine is coming, or send a note.",
+              href: "/mentorship",
+              label: "See the groups",
+            },
+            {
+              icon: Sunrise,
+              title: "If you just got out",
+              body: "Seven Los Angeles County programs for a bed, a job, or a case manager. Call them yourself.",
+              href: "/resources",
+              label: "Open the list",
+            },
+            {
+              icon: Briefcase,
+              title: "If you run a business",
+              body: "Tell her what you already do. She will look for a way it can serve a woman inside or out.",
+              href: "/partners",
+              label: "Tell her what you do",
+            },
+            {
+              icon: HandHeart,
+              title: "If you can show up",
+              body: "Volunteers come to meet the women. A facility has to clear you. Come back more than once.",
+              href: "/volunteer",
+              label: "Volunteer",
+            },
+            {
+              icon: Gift,
+              title: "If you can give",
+              body: "A check in the mail covers journals, bus fare, and the cost of getting to the visits.",
+              href: "/donate",
+              label: "Give",
+            },
+          ].map((card) => (
+            <article key={card.title} className="flex flex-col bg-background p-5">
+              <card.icon className="size-7 text-[#e2813f]" aria-hidden />
+              <h3 className="mt-3 text-2xl">{card.title}</h3>
               <p className="mt-2 flex-1 text-sm leading-6 text-muted-foreground">
-                {body}
+                {card.body}
               </p>
               <Link
-                href={href}
+                href={card.href}
                 className="mt-4 text-sm font-medium text-primary underline-offset-4 hover:underline"
               >
-                {label}
+                {card.label}
               </Link>
             </article>
           ))}
